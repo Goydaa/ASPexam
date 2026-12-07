@@ -1,4 +1,4 @@
-# NotesApi (.NET 8 Minimal API + веб-интерфейс)
+# NotesApi 
 
 Запуск:
     dotnet run
